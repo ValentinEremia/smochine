@@ -21,7 +21,7 @@ export function HeroSection() {
             {highlights.map((item) => <span key={item} className="flex items-center gap-2"><Check size={15} className="text-[#72a83d]" />{item}</span>)}
           </div>
         </div>
-        <div className="relative aspect-[1586/992] h-auto self-stretch bg-white sm:aspect-auto sm:h-[660px] lg:h-full lg:min-h-[720px]">
+        <div className="relative h-[63vw] min-h-[230px] max-h-[400px] self-stretch bg-white sm:h-[660px] sm:max-h-none lg:h-full lg:min-h-[720px]">
           <Image src="/patrick-alexia-hero-bright.jpg" alt="Patrick și Alexia alături de recolta lor de smochine" fill priority quality={88} sizes="(max-width:1024px) 100vw, 60vw" className="hero-image object-contain object-center sm:object-cover" />
           <div className="absolute inset-y-0 left-0 z-10 hidden w-48 bg-gradient-to-r from-white to-transparent dark:from-[#132118] lg:block" />
         </div>

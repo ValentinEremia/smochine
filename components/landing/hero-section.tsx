@@ -6,7 +6,7 @@ const highlights = ["Fără pesticide", "Culese dimineața", "Recoltă mică"];
 export function HeroSection() {
   return (
     <section id="acasa" className="anchor-section relative mt-[var(--header-height)] bg-white dark:bg-[#132118]">
-      <div className="pointer-events-none absolute left-[3%] top-[16%] rotate-[-24deg] text-[#86b34c]/35"><Leaf size={54} /></div>
+      <div className="pointer-events-none absolute left-[3%] top-[16%] hidden rotate-[-24deg] text-[#86b34c]/35 sm:block"><Leaf size={54} /></div>
       <div className="pointer-events-none absolute right-[4%] top-[12%] rotate-[28deg] text-[#86b34c]/35"><Leaf size={38} /></div>
       <div className="mx-auto grid min-h-[calc(100svh-var(--header-height))] max-w-[1440px] items-center lg:grid-cols-[.82fr_1.18fr]">
         <div className="hero-copy relative z-10 px-6 py-16 sm:px-12 lg:px-16 xl:px-20">
@@ -21,8 +21,8 @@ export function HeroSection() {
             {highlights.map((item) => <span key={item} className="flex items-center gap-2"><Check size={15} className="text-[#72a83d]" />{item}</span>)}
           </div>
         </div>
-        <div className="relative h-[540px] self-stretch sm:h-[660px] lg:h-full lg:min-h-[720px]">
-          <Image src="/patrick-alexia-hero-bright.jpg" alt="Patrick și Alexia alături de recolta lor de smochine" fill priority quality={88} sizes="(max-width:1024px) 100vw, 60vw" className="hero-image object-cover object-center" />
+        <div className="relative aspect-[1586/992] h-auto self-stretch bg-white sm:aspect-auto sm:h-[660px] lg:h-full lg:min-h-[720px]">
+          <Image src="/patrick-alexia-hero-bright.jpg" alt="Patrick și Alexia alături de recolta lor de smochine" fill priority quality={88} sizes="(max-width:1024px) 100vw, 60vw" className="hero-image object-contain object-center sm:object-cover" />
           <div className="absolute inset-y-0 left-0 z-10 hidden w-48 bg-gradient-to-r from-white to-transparent dark:from-[#132118] lg:block" />
         </div>
       </div>

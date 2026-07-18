@@ -34,7 +34,7 @@
 .reveal-left { transform: translate3d(-38px, 18px, 0); }
 .reveal-right { transform: translate3d(38px, 18px, 0); }
 .reveal.is-visible { opacity: 1; transform: translate3d(0, 0, 0); }
-.hero-image { animation: hero-scale 1.5s cubic-bezier(.22,1,.36,1) both; }
+.hero-image { backface-visibility: hidden; }
 .hero-copy > * { animation: hero-up .8s cubic-bezier(.22,1,.36,1) both; }
 .hero-copy > :nth-child(2) { animation-delay: .1s; }
 .hero-copy > :nth-child(3) { animation-delay: .2s; }
@@ -49,7 +49,6 @@
 .process-card { box-shadow: 0 24px 55px -42px rgb(23 59 37 / .55); transition: transform .35s ease, box-shadow .35s ease; }
 .process-card:hover { transform: translateY(-7px); box-shadow: 0 28px 60px -36px rgb(23 59 37 / .42); }
 
-@keyframes hero-scale { from { opacity: .65; transform: scale(1.035); } to { opacity: 1; transform: scale(1); } }
 @keyframes hero-up { from { opacity: 0; transform: translateY(22px); } to { opacity: 1; transform: translateY(0); } }
 @keyframes badge-float { 0%,100% { transform: translateY(0) rotate(-1deg); } 50% { transform: translateY(-8px) rotate(1deg); } }
 @keyframes orb-drift { 0%,100% { transform: translate3d(0,0,0) scale(1); } 50% { transform: translate3d(14px,-10px,0) scale(1.06); } }

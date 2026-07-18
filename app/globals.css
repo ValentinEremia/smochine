@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root { --header-height: 5rem; }
+  html { scroll-behavior: smooth; scroll-padding-top: var(--header-height); }
+  body { @apply bg-[#fbf8f0] font-sans text-stone-900 antialiased transition-colors duration-300 dark:bg-[#11120e] dark:text-stone-100; }
+  ::selection { @apply bg-fig-200 text-fig-950; }
+  :focus-visible { @apply outline-none ring-2 ring-fig-600 ring-offset-4 ring-offset-[#fbf8f0] dark:ring-fig-300 dark:ring-offset-[#11120e]; }
+}
+
+@layer components {
+  .nav-link { @apply text-stone-600 transition hover:text-fig-700 dark:text-stone-300 dark:hover:text-fig-300; }
+  .eyebrow { @apply mb-4 text-xs font-bold uppercase tracking-[.22em] text-fig-700 dark:text-fig-300; }
+  .section-title { @apply font-display text-4xl font-semibold leading-tight tracking-tight sm:text-5xl; }
+  .section-copy { @apply mt-5 text-lg leading-8 text-stone-600 dark:text-stone-400; }
+  .card { @apply rounded-3xl border border-stone-200/80 bg-white/60 p-8 shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-soft dark:border-white/10 dark:bg-white/[.035]; }
+  .anchor-section { scroll-margin-top: 0; min-height: calc(100svh - var(--header-height)); }
+  .skip-link { @apply fixed left-4 top-3 z-[100] -translate-y-20 rounded-full bg-fig-800 px-5 py-3 font-bold text-white transition-transform focus:translate-y-0; }
+}
+
+.reveal { opacity: 0; transform: translate3d(0, 34px, 0); transition: opacity .75s cubic-bezier(.22,1,.36,1), transform .75s cubic-bezier(.22,1,.36,1); transition-delay: var(--reveal-delay, 0ms); }
+.reveal-left { transform: translate3d(-38px, 18px, 0); }
+.reveal-right { transform: translate3d(38px, 18px, 0); }
+.reveal.is-visible { opacity: 1; transform: translate3d(0, 0, 0); }
+.hero-image { animation: hero-scale 1.5s cubic-bezier(.22,1,.36,1) both; }
+.hero-copy > * { animation: hero-up .8s cubic-bezier(.22,1,.36,1) both; }
+.hero-copy > :nth-child(2) { animation-delay: .1s; }
+.hero-copy > :nth-child(3) { animation-delay: .2s; }
+.hero-copy > :nth-child(4) { animation-delay: .3s; }
+.hero-copy > :nth-child(5) { animation-delay: .4s; }
+.image-shell { box-shadow: 0 30px 80px -35px rgb(36 23 39 / .45); }
+.floating-badge { animation: badge-float 5s ease-in-out infinite; }
+.orb { animation: orb-drift 8s ease-in-out infinite; }
+.orb-delay { animation-delay: -4s; }
+.cta-glow::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(110deg, transparent 25%, rgb(255 255 255 / .08) 45%, transparent 65%); transform: translateX(-120%); animation: shine 7s ease-in-out infinite; }
+
+@keyframes hero-scale { from { opacity: .65; transform: scale(1.035); } to { opacity: 1; transform: scale(1); } }
+@keyframes hero-up { from { opacity: 0; transform: translateY(22px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes badge-float { 0%,100% { transform: translateY(0) rotate(-1deg); } 50% { transform: translateY(-8px) rotate(1deg); } }
+@keyframes orb-drift { 0%,100% { transform: translate3d(0,0,0) scale(1); } 50% { transform: translate3d(14px,-10px,0) scale(1.06); } }
+@keyframes shine { 0%,65% { transform: translateX(-120%); } 85%,100% { transform: translateX(120%); } }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+  .reveal { opacity: 1; transform: none; }
+}

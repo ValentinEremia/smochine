@@ -15,17 +15,17 @@ export const metadata: Metadata = {
     locale: "ro_RO",
     title: "Grădina lui Patrick & Alexia",
     description: "Smochine proaspete, culese cu grijă din grădina familiei.",
-    images: [{ url: "/patrick-alexia-hero-v4.jpg", width: 1586, height: 992, alt: "Patrick și Alexia în grădina cu smochini" }],
+    images: [{ url: "/patrick-alexia-hero-bright.jpg", width: 1586, height: 992, alt: "Patrick și Alexia alături de recolta lor de smochine" }],
   },
-  twitter: { card: "summary_large_image", title: "Grădina lui Patrick & Alexia", description: "Smochine proaspete, culese cu grijă.", images: ["/patrick-alexia-hero-v4.jpg"] },
+  twitter: { card: "summary_large_image", title: "Grădina lui Patrick & Alexia", description: "Smochine proaspete, culese cu grijă.", images: ["/patrick-alexia-hero-bright.jpg"] },
 };
 
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
   themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#fbf8f0" },
-    { media: "(prefers-color-scheme: dark)", color: "#11120e" },
+    { media: "(prefers-color-scheme: light)", color: "#fffdf8" },
+    { media: "(prefers-color-scheme: dark)", color: "#101b14" },
   ],
 };
 

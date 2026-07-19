@@ -12,7 +12,10 @@ export function OrderForm() {
     event.preventDefault();
     setStatus("sending");
     const form = event.currentTarget;
-    const body = new URLSearchParams(new FormData(form) as unknown as Record<string, string>);
+    const body = new URLSearchParams();
+    for (const [key, value] of new FormData(form).entries()) {
+      body.append(key, String(value));
+    }
 
     try {
       const response = await fetch("/", {
@@ -47,7 +50,7 @@ export function OrderForm() {
               <div><CheckCircle2 size={52} className="mx-auto text-[#43843d]" /><h3 className="mt-5 font-display text-4xl font-semibold">Cererea a plecat!</h3><p className="mx-auto mt-3 max-w-sm leading-7 text-[#688071] dark:text-white/60">Mulțumim! Verificăm recolta și revenim cât de curând cu toate detaliile.</p><button type="button" onClick={() => setStatus("idle")} className="mt-6 text-xs font-bold uppercase tracking-wider text-[#43843d]">Trimite altă cerere</button></div>
             </div>
           ) : (
-            <form name="cerere-comanda" method="POST" data-netlify="true" data-netlify-honeypot="bot-field" onSubmit={handleSubmit}>
+            <form name="cerere-comanda" action="/" method="POST" data-netlify="true" data-netlify-honeypot="bot-field" onSubmit={handleSubmit}>
               <input type="hidden" name="form-name" value="cerere-comanda" />
               <input type="hidden" name="subject" value="Cerere nouă de pe site — Grădina lui Patrick & Alexia" />
               <p className="hidden"><label>Nu completa acest câmp: <input name="bot-field" /></label></p>

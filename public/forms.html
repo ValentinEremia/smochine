@@ -8,16 +8,15 @@
   <body>
     <form name="cerere-comanda" method="POST" data-netlify="true" data-netlify-honeypot="bot-field">
       <input type="hidden" name="form-name" value="cerere-comanda">
-      <input type="hidden" name="subject" value="Cerere nouă de pe site — Grădina lui Patrick & Alexia">
+      <input type="hidden" name="subject" data-remove-prefix value="Cerere nouă de pe site — Grădina lui Patrick și Alexia">
       <p><label>Câmp anti-spam: <input name="bot-field"></label></p>
-      <p><label>Nume: <input type="text" name="name"></label></p>
-      <p><label>Telefon: <input type="tel" name="phone"></label></p>
-      <p><label>Email: <input type="email" name="email"></label></p>
-      <p><label>Produs: <select name="product"><option>Brown Turkey — 22 lei/kg</option><option>Galben Românesc — 32 lei/kg</option><option>Dulceața Mihaelei — 25 lei/borcan</option><option>Mai multe produse</option><option>Doar informații</option></select></label></p>
-      <p><label>Cantitate: <input type="text" name="quantity"></label></p>
-      <p><label>Metoda de răspuns: <select name="reply-method"><option>Telefon</option><option>Email</option><option>Oricare</option></select></label></p>
-      <p><label>Mesaj: <textarea name="message"></textarea></label></p>
-      <p><label>Consimțământ: <input type="checkbox" name="consent"></label></p>
+      <p><label>Nume client: <input type="text" name="nume-client"></label></p>
+      <p><label>Telefon client: <input type="tel" name="telefon-client"></label></p>
+      <p><label>Email client: <input type="email" name="email-client"></label></p>
+      <p><label>Produs comandat: <select name="produs-comandat"><option>Brown Turkey — 22 lei/kg</option><option>Galben Românesc — 32 lei/kg</option><option>Dulceața Mihaelei — 25 lei/borcan</option><option>Mai multe produse</option><option>Doar informații</option></select></label></p>
+      <p><label>Cantitate: <input type="text" name="cantitate"></label></p>
+      <p><label>Mesaj: <textarea name="mesaj"></textarea></label></p>
+      <p><label>Consimțământ: <input type="checkbox" name="consimtamant" value="Da, clientul și-a dat acordul"></label></p>
       <p><button type="submit">Trimite</button></p>
     </form>
   </body>

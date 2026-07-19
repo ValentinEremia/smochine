@@ -52,20 +52,19 @@ export function OrderForm() {
           ) : (
             <form name="cerere-comanda" action="/forms.html" method="POST" data-netlify="true" data-netlify-honeypot="bot-field" onSubmit={handleSubmit}>
               <input type="hidden" name="form-name" value="cerere-comanda" />
-              <input type="hidden" name="subject" value="Cerere nouă de pe site — Grădina lui Patrick & Alexia" />
+              <input type="hidden" name="subject" data-remove-prefix="" value="Cerere nouă de pe site — Grădina lui Patrick și Alexia" />
               <p className="hidden"><label>Nu completa acest câmp: <input name="bot-field" /></label></p>
 
               <div className="grid gap-5 sm:grid-cols-2">
-                <label className="text-xs font-bold uppercase tracking-[.1em]">Numele tău<input className={fieldClass} name="name" type="text" autoComplete="name" required placeholder="Cum te numești?" /></label>
-                <label className="text-xs font-bold uppercase tracking-[.1em]">Telefon<input className={fieldClass} name="phone" type="tel" autoComplete="tel" required placeholder="07xx xxx xxx" /></label>
-                <label className="text-xs font-bold uppercase tracking-[.1em]">Email<input className={fieldClass} name="email" type="email" autoComplete="email" required placeholder="nume@email.ro" /></label>
-                <label className="text-xs font-bold uppercase tracking-[.1em]">Ce dorești?<select className={fieldClass} name="product" required defaultValue=""><option value="" disabled>Alege produsul</option><option>Brown Turkey — 22 lei/kg</option><option>Galben Românesc — 32 lei/kg</option><option>Dulceața Mihaelei — 25 lei/borcan</option><option>Mai multe produse</option><option>Doar informații</option></select></label>
-                <label className="text-xs font-bold uppercase tracking-[.1em]">Cantitate<input className={fieldClass} name="quantity" type="text" placeholder="Ex: 2 kg / 3 borcane" /></label>
-                <label className="text-xs font-bold uppercase tracking-[.1em]">Cum preferi răspunsul?<select className={fieldClass} name="reply-method" defaultValue="Telefon"><option>Telefon</option><option>Email</option><option>Oricare</option></select></label>
+                <label className="text-xs font-bold uppercase tracking-[.1em]">Numele tău<input className={fieldClass} name="nume-client" type="text" autoComplete="name" required placeholder="Cum te numești?" /></label>
+                <label className="text-xs font-bold uppercase tracking-[.1em]">Telefon<input className={fieldClass} name="telefon-client" type="tel" autoComplete="tel" required placeholder="07xx xxx xxx" /></label>
+                <label className="text-xs font-bold uppercase tracking-[.1em]">Email<input className={fieldClass} name="email-client" type="email" autoComplete="email" required placeholder="nume@email.ro" /></label>
+                <label className="text-xs font-bold uppercase tracking-[.1em]">Ce dorești?<select className={fieldClass} name="produs-comandat" required defaultValue=""><option value="" disabled>Alege produsul</option><option>Brown Turkey — 22 lei/kg</option><option>Galben Românesc — 32 lei/kg</option><option>Dulceața Mihaelei — 25 lei/borcan</option><option>Mai multe produse</option><option>Doar informații</option></select></label>
+                <label className="text-xs font-bold uppercase tracking-[.1em] sm:col-span-2">Cantitate<input className={fieldClass} name="cantitate" type="text" placeholder="Ex: 2 kg / 3 borcane" /></label>
               </div>
 
-              <label className="mt-5 block text-xs font-bold uppercase tracking-[.1em]">Mesaj<textarea className={`${fieldClass} min-h-28 resize-y`} name="message" placeholder="Spune-ne orice detaliu ne-ar ajuta..." /></label>
-              <label className="mt-5 flex items-start gap-3 text-xs leading-5 text-[#688071] dark:text-white/55"><input className="mt-1 accent-[#43843d]" type="checkbox" name="consent" required />Sunt de acord ca datele mele să fie folosite pentru a primi un răspuns la această cerere.</label>
+              <label className="mt-5 block text-xs font-bold uppercase tracking-[.1em]">Mesaj<textarea className={`${fieldClass} min-h-28 resize-y`} name="mesaj" placeholder="Spune-ne orice detaliu ne-ar ajuta..." /></label>
+              <label className="mt-5 flex items-start gap-3 text-xs leading-5 text-[#688071] dark:text-white/55"><input className="mt-1 accent-[#43843d]" type="checkbox" name="consimtamant" value="Da, clientul și-a dat acordul" required />Sunt de acord ca datele mele să fie folosite pentru a primi un răspuns la această cerere.</label>
 
               {status === "error" && <p className="mt-5 rounded-xl bg-red-50 p-3 text-sm text-red-700" role="alert">Cererea nu a putut fi trimisă. Încearcă din nou sau sună-ne.</p>}
               <button disabled={status === "sending"} type="submit" className="group mt-7 inline-flex w-full items-center justify-center gap-3 rounded-full bg-[#43843d] px-7 py-4 text-[11px] font-bold uppercase tracking-[.12em] text-white transition hover:bg-[#28682f] disabled:cursor-wait disabled:opacity-65">{status === "sending" ? "Se trimite..." : "Trimite cererea"}<ArrowRight size={16} className="transition group-hover:translate-x-1" /></button>

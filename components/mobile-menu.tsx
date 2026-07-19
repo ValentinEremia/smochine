@@ -3,7 +3,7 @@
 import { Menu, X } from "lucide-react";
 import { useState } from "react";
 
-const links = [["Povestea", "#poveste"], ["Smochinele", "#smochine"], ["Cum culegem", "#proces"]];
+const links = [["Produse și prețuri", "#produse"], ["Povestea", "#poveste"], ["Cum culegem", "#proces"]];
 
 export function MobileMenu() {
   const [open, setOpen] = useState(false);

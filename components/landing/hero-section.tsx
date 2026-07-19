@@ -14,7 +14,7 @@ export function HeroSection() {
           <h1 className="mt-7 font-display text-[clamp(3.8rem,7.2vw,7.2rem)] font-semibold leading-[.84] tracking-[-.055em] text-[#173b25] dark:text-white">Smochine<br /><span className="text-[#72a83d]">bune,</span><br />culese cu drag.</h1>
           <p className="mt-7 max-w-lg text-base leading-7 text-[#52705c] dark:text-white/65">Patrick și sora lui, Alexia, aleg cele mai bune smochine din grădina familiei. Dulci, parfumate și gata să ajungă la tine.</p>
           <div className="mt-8 flex flex-wrap gap-3">
-            <a href="#comanda" className="group inline-flex items-center gap-3 rounded-full bg-[#43843d] px-7 py-4 text-[11px] font-bold uppercase tracking-[.12em] text-white transition hover:-translate-y-1 hover:bg-[#28682f]">Rezervă o lădiță <ArrowRight size={16} className="transition group-hover:translate-x-1" /></a>
+            <a href="#formular" className="group inline-flex items-center gap-3 rounded-full bg-[#43843d] px-7 py-4 text-[11px] font-bold uppercase tracking-[.12em] text-white transition hover:-translate-y-1 hover:bg-[#28682f]">Rezervă o lădiță <ArrowRight size={16} className="transition group-hover:translate-x-1" /></a>
             <a href="#poveste" className="inline-flex items-center rounded-full border border-[#173b25]/20 px-7 py-4 text-[11px] font-bold uppercase tracking-[.12em] transition hover:border-[#43843d] hover:text-[#43843d] dark:border-white/20">Descoperă povestea</a>
           </div>
           <div className="mt-9 flex flex-wrap gap-x-6 gap-y-3 text-xs font-medium text-[#52705c] dark:text-white/55">

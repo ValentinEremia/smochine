@@ -3,7 +3,7 @@ import { MobileMenu } from "@/components/mobile-menu";
 import { ThemeToggle } from "@/components/theme-toggle";
 
 const navigation = [
-  { href: "#smochine", label: "Smochine" },
+  { href: "#produse", label: "Produse & prețuri" },
   { href: "#poveste", label: "Povestea noastră" },
   { href: "#proces", label: "Cum culegem" },
 ];
@@ -21,7 +21,7 @@ export function SiteHeader() {
         </nav>
         <div className="flex items-center gap-2">
           <ThemeToggle />
-          <a href="#comanda" className="hidden rounded-full bg-[#43843d] px-5 py-3 text-[10px] font-bold uppercase tracking-[.13em] text-white transition hover:bg-[#28682f] sm:block">Vreau smochine</a>
+          <a href="#formular" className="hidden rounded-full bg-[#43843d] px-5 py-3 text-[10px] font-bold uppercase tracking-[.13em] text-white transition hover:bg-[#28682f] sm:block">Vreau smochine</a>
           <MobileMenu />
         </div>
       </div>

@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ro">
+  <head>
+    <meta charset="utf-8">
+    <meta name="robots" content="noindex">
+    <title>Cerere comandă</title>
+  </head>
+  <body>
+    <form name="cerere-comanda" method="POST" data-netlify="true" data-netlify-honeypot="bot-field">
+      <input type="hidden" name="form-name" value="cerere-comanda">
+      <input type="hidden" name="subject" value="Cerere nouă de pe site — Grădina lui Patrick & Alexia">
+      <p><label>Câmp anti-spam: <input name="bot-field"></label></p>
+      <p><label>Nume: <input type="text" name="name"></label></p>
+      <p><label>Telefon: <input type="tel" name="phone"></label></p>
+      <p><label>Email: <input type="email" name="email"></label></p>
+      <p><label>Produs: <select name="product"><option>Brown Turkey — 22 lei/kg</option><option>Galben Românesc — 32 lei/kg</option><option>Dulceața Mihaelei — 25 lei/borcan</option><option>Mai multe produse</option><option>Doar informații</option></select></label></p>
+      <p><label>Cantitate: <input type="text" name="quantity"></label></p>
+      <p><label>Metoda de răspuns: <select name="reply-method"><option>Telefon</option><option>Email</option><option>Oricare</option></select></label></p>
+      <p><label>Mesaj: <textarea name="message"></textarea></label></p>
+      <p><label>Consimțământ: <input type="checkbox" name="consent"></label></p>
+      <p><button type="submit">Trimite</button></p>
+    </form>
+  </body>
+</html>
